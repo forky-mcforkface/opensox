@@ -41,7 +41,7 @@
     "react-hook-form": "^7.68.0",
     "react-qr-code": "^2.0.18",
     "react-tweet": "^3.2.1",
-    "sanitize-html": "^2.11.0",
+    "sanitize-html": "^2.18.2",
     "superjson": "^2.2.5",
     "tailwind-merge": "^2.5.4",
     "tailwindcss-animate": "^1.0.7",
